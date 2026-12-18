@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lexxy STORE.ID</string>
+    <string name="a11y_description">Dipakai Lexxy STORE.ID hanya untuk mengirim ketukan (tap) otomatis ke layar sesuai hasil pengenalan gambar. Aplikasi tidak membaca isi layar lewat layanan ini.</string>
+</resources>
